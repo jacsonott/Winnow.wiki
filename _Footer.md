@@ -1,0 +1,1 @@
+This wiki is published from [`docs/wiki/`](https://github.com/jacsonott/Winnow/tree/develop/docs/wiki) on the `develop` branch and rebuilt every time it changes there, so edit the pages in the repository: an edit made here is overwritten by the next publish.
